@@ -4,6 +4,8 @@ This repository is a **clean public-facing workspace** for the current Erdős #4
 
 It is **not yet a complete proof** of Erdős #461. The current state is a conditional exact-fibre / deficit route, with remaining inputs listed in [`docs/CURRENT_STATUS.md`](docs/CURRENT_STATUS.md) and [`docs/NEXT_TASKS.md`](docs/NEXT_TASKS.md).
 
+A consolidated obstruction atlas of refuted, retired, superseded, and still-open proof architectures is maintained in [`docs/ROUTE_GRAVEYARD.md`](docs/ROUTE_GRAVEYARD.md). Future proof-search runs should consult it before reopening an old route.
+
 ## Main principle
 
 Let
@@ -64,5 +66,7 @@ Either unconditional bound proves Erdős #461; the former is stronger and more e
 ## What is deliberately excluded
 
 This repository should not contain the full experimental Aristotle workspace. Dead branches, old CRT/residue graph attempts, raw affine-mass attempts, and unrelated `PeelSemantics` work should remain in a private/archive branch, not in the main public proof path.
+
+The **architectural conclusions** of those dead branches are nevertheless recorded in [`docs/ROUTE_GRAVEYARD.md`](docs/ROUTE_GRAVEYARD.md), so future proof-search does not rediscover already-refuted or circular routes.
 
 See [`docs/REVIEW_HYGIENE.md`](docs/REVIEW_HYGIENE.md).
